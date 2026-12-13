@@ -1,0 +1,92 @@
+{
+  "defaults": {
+    "readyMarker": "40x10+600+758",
+    "readyTimeoutMs": 45000,
+    "scrollRegion": "280x240+10+145",
+    "wheelPoint": {
+      "x": 500,
+      "y": 420
+    }
+  },
+  "demos": [
+    {
+      "id": "gpui",
+      "label": "GPUI",
+      "url": "https://gpui-hello-world.vendefy.workers.dev/",
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "nativeshell",
+      "label": "Native Shell",
+      "url": "https://nativeshell-market.vendefy.workers.dev/",
+      "renderer": "DOM"
+    },
+    {
+      "id": "flutter",
+      "label": "Flutter",
+      "url": "https://flutter-market.vendefy.workers.dev/",
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "svelte",
+      "label": "Svelte",
+      "url": "https://svelte-market.vendefy.workers.dev/",
+      "renderer": "DOM"
+    },
+    {
+      "id": "avalonia",
+      "label": "Avalonia",
+      "url": "https://avalonia-market.vendefy.workers.dev/",
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "uno",
+      "label": "Uno Platform",
+      "url": "https://uno-market.vendefy.workers.dev/",
+      "readyTimeoutMs": 90000,
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "dioxus",
+      "label": "Dioxus",
+      "url": "https://dioxus-market.vendefy.workers.dev/",
+      "renderer": "DOM"
+    },
+    {
+      "id": "dioxus-blitz",
+      "label": "Dioxus Blitz",
+      "url": "https://dioxus-blitz-market.vendefy.workers.dev/",
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "lynx",
+      "label": "LynxJS",
+      "url": "https://lynx-market.vendefy.workers.dev/",
+      "renderer": "DOM"
+    },
+    {
+      "id": "coi",
+      "label": "Coi",
+      "url": "https://coi-market.vendefy.workers.dev/",
+      "renderer": "DOM"
+    },
+    {
+      "id": "egui",
+      "label": "egui",
+      "url": "https://egui-market.vendefy.workers.dev/",
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "slint",
+      "label": "Slint",
+      "url": "https://slint-market.vendefy.workers.dev/",
+      "renderer": "Canvas/GPU"
+    },
+    {
+      "id": "haxeon",
+      "label": "Haxeon",
+      "url": "https://haxeon-market.joao-9f7.workers.dev/",
+      "renderer": "Canvas/GPU"
+    }
+  ]
+}
