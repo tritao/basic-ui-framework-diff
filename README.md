@@ -22,7 +22,3 @@ Each catalog starts with 10,000 rows and grows in batches of 10,000. Twenty samp
 The rAF/s overlay counts browser animation callbacks during interaction and for three seconds afterward. It cannot measure framework paint rate or input latency. Compare on the same device and browser with the same cache state.
 
 See each folder's README for build instructions. To deploy your own copy, choose unique Worker names in each wrangler.toml and run Wrangler from the individual app folder.
-
-## Automated browser benchmarks
-
-The [benchmark runner](benchmarks/README.md) measures catalog readiness, CPU and scroll pacing in isolated headless Chrome profiles. It generates separate DOM and canvas/GPU tables and reports default accessibility-tree coverage alongside them.
